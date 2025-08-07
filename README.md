@@ -1,0 +1,1 @@
+# Activity-20-Palindrome-Detector
